@@ -18,32 +18,31 @@ A full-stack web application for managing street food vans.
 ## 📸 Screenshots
 
 ### Login
-![Login](images/login.png)
+![Login](Images/SignIn.png)
 
 ### Signup
-![Signup](images/signup.png)
+![Signup](Images/SignUp.png)
 
-### Reports
-![Reports](images/reports.png)
+### Reports (Admin)
+![Reports](Images/Admins.png)
 
-### Stock
-![Stock](images/stock.png)
+### Stock Management
+![Stock](Images/Stock.png)
 
 ### Products
-![Products](images/products.png)
+![Products](Images/Product.png)
 
-### Vans
-![Vans](images/vans_admin.png)
+### Vans (Admin)
+![Vans](Images/Vans.png)
 
 ### Customers
-![Customers](images/customers.png)
+![Customers](Images/Customers.png)
 
 ### Warehouses
-![Warehouses](images/warehouses.png)
+![Warehouses](Images/Warehouse.png)
 
-### Customer View
-![Customer Vans](images/vans_customer.png)
-
+### Order Page
+![Order](Images/UserOrder.png)
 ## ⚙️ Run the project
 
 ```bash
